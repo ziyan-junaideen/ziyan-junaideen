@@ -22,20 +22,20 @@ Most of my public code is payments tooling: SDKs and store plugins for the Edge 
 | [ex_quickbooks](https://github.com/ziyan-junaideen/ex_quickbooks) · [ex_disposable](https://github.com/ziyan-junaideen/ex_disposable) | Elixir libraries for QuickBooks and disposable-email detection. |
 | [jdeen-cli](https://github.com/ziyan-junaideen/jdeen-cli) | Go command-line client for my site's JSON:API. |
 
-### Products I build and run
+### Products I've built
 
-These are private repositories, which is where most of the green squares come from. Each is a Phoenix LiveView app on PostgreSQL with a React Native (Expo) mobile app, deployed through GitHub Actions to a server I provision with Ansible.
+I designed and built these products end to end, from the data model to deployment. Each is a Phoenix LiveView app on PostgreSQL, shipped through GitHub Actions to servers provisioned with Ansible. The code is in private repositories, which is why much of my contribution graph doesn't link to public code.
 
-- **[FindLove](https://www.findlove.lk)**, a dating and matrimony platform for Sri Lanka. PostGIS discovery, passkeys, one subscription model across Stripe, the App Store and Google Play, and an MCP server for admin tasks.
+- **[FindLove](https://www.findlove.lk)**, a dating and matrimony platform for Sri Lanka. I built PostGIS-based discovery, passkey sign-in, one subscription model across Stripe, the App Store and Google Play, and an MCP server for admin tasks.
 - **[InMemory](https://www.inmemory.lk)**, an obituary and memorial platform, with family-managed notices, a vendor portal and identity verification.
 - **[The Roll](https://www.theroll.lk)**, a directory of Sri Lanka's attorneys, law firms and chambers, searchable by district, practice area and language.
-- **[Chimes](https://chimes.jdeen.com)** (in development), a congregation management system churches license and run themselves: giving, attendance, child check-in and a member app.
+- **[Chimes](https://chimes.jdeen.com)**, a congregation management system churches license and host themselves: giving, attendance, child check-in and a member app.
 
 ### Stack
 
-**Languages:** Ruby, Elixir, JavaScript/TypeScript, Go
-**Frameworks:** Ruby on Rails, Phoenix LiveView, React Native (Expo), Stimulus
-**Payments:** gateways, card processing, ACH, 3-D Secure, ISO 8583, PCI DSS, Stripe
-**Data and delivery:** PostgreSQL, PostGIS, Redis, Sidekiq, Oban, GitHub Actions, Ansible, AWS
+- **Languages:** Ruby, Elixir, JavaScript/TypeScript, Go
+- **Frameworks:** Ruby on Rails, Phoenix LiveView, Stimulus
+- **Payments:** gateways, card processing, ACH, 3-D Secure, ISO 8583, PCI DSS, Stripe
+- **Data and delivery:** PostgreSQL, PostGIS, Redis, Sidekiq, Oban, GitHub Actions, Ansible, AWS
 
 I write about what I build at [jdeen.com](https://www.jdeen.com).
