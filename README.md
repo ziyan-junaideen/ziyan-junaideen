@@ -35,7 +35,7 @@ I designed and built these products end to end, from the data model to deploymen
 I've also built foundations for specific industries. Each one already covers the public website, back office and customer portal a business in that niche needs, so a tailored, feature-rich app can ship quickly rather than being built from scratch. Every deployment serves a single business and runs on Phoenix LiveView and PostgreSQL.
 
 - **[Chimes](https://www.chimeschms.com)**, for churches: a church website plus giving, attendance, child check-in and a member app. Congregations license and host it themselves, with no monthly subscription.
-- **Estate**, for real-estate agencies: a listings website, a back office, and a portal where landlords, tenants, buyers and sellers manage shortlists, enquiries, viewings and invoices.
+- **[Estate](https://estate.jdeen.com)**, for real-estate agencies: a listings website, a back office, and a portal where landlords, tenants, buyers and sellers manage shortlists, enquiries, viewings and invoices.
 - **Counsel**, for law firms, chambers and solo lawyers: a practice website and administration, designed to sync the practice's profile with The Roll.
 - **Vigil**, for funeral homes: a public website, a staff back office and a family portal.
 
