@@ -29,7 +29,7 @@ I designed and built these products end to end, from the data model to deploymen
 - **[FindLove](https://www.findlove.lk)**, a dating and matrimony platform for Sri Lanka. I built PostGIS-based discovery, passkey sign-in, one subscription model across Stripe, the App Store and Google Play, and an MCP server for admin tasks.
 - **[InMemory](https://www.inmemory.lk)**, an obituary and memorial platform, with family-managed notices, a vendor portal and identity verification.
 - **[The Roll](https://www.theroll.lk)**, a directory of Sri Lanka's attorneys, law firms and chambers, searchable by district, practice area and language.
-- **[Chimes](https://chimes.jdeen.com)**, a congregation management system churches license and host themselves: giving, attendance, child check-in and a member app.
+- **[Chimes](https://www.chimeschms.com)**, a congregation management system churches license and host themselves: giving, attendance, child check-in and a member app.
 
 ### Stack
 
