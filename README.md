@@ -29,11 +29,19 @@ I designed and built these products end to end, from the data model to deploymen
 - **[FindLove](https://www.findlove.lk)**, a dating and matrimony platform for Sri Lanka. I built PostGIS-based discovery, passkey sign-in, one subscription model across Stripe, the App Store and Google Play, and an MCP server for admin tasks.
 - **[InMemory](https://www.inmemory.lk)**, an obituary and memorial platform, with family-managed notices, a vendor portal and identity verification.
 - **[The Roll](https://www.theroll.lk)**, a directory of Sri Lanka's attorneys, law firms and chambers, searchable by district, practice area and language.
-- **[Chimes](https://www.chimeschms.com)**, a congregation management system churches license and host themselves: giving, attendance, child check-in and a member app.
+
+### Platforms for niche businesses
+
+I've also built foundations for specific industries. Each one already covers the public website, back office and customer portal a business in that niche needs, so a tailored, feature-rich app can ship quickly rather than being built from scratch. Every deployment serves a single business and runs on Phoenix LiveView and PostgreSQL.
+
+- **[Chimes](https://www.chimeschms.com)**, for churches: a church website plus giving, attendance, child check-in and a member app. Congregations license and host it themselves, with no monthly subscription.
+- **Estate**, for real-estate agencies: a listings website, a back office, and a portal where landlords, tenants, buyers and sellers manage shortlists, enquiries, viewings and invoices.
+- **Counsel**, for law firms, chambers and solo lawyers: a practice website and administration, designed to sync the practice's profile with The Roll.
+- **Vigil**, for funeral homes: a public website, a staff back office and a family portal.
 
 ### Stack
 
-- **Languages:** Ruby, Elixir, JavaScript/TypeScript, Go
+- **Languages:** Ruby, Elixir, JavaScript/TypeScript; learning Rust
 - **Frameworks:** Ruby on Rails, Phoenix LiveView, Stimulus
 - **Payments:** gateways, card processing, ACH, 3-D Secure, ISO 8583, PCI DSS, Stripe
 - **Data and delivery:** PostgreSQL, PostGIS, Redis, Sidekiq, Oban, GitHub Actions, Ansible, AWS
