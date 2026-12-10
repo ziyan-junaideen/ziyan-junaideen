@@ -10,6 +10,18 @@ Lead software engineer working in **Ruby on Rails** and **Elixir/Phoenix**, with
 - **[GivingFire](https://givingfire.com)** (2017–2022), sole engineer on a Rails donation platform used by about 250 churches and non-profits, processing $100M+ a year across card, ACH and cash.
 - Before that: e-commerce and logistics at Textbook Valet, and a fashion marketplace at Orpiva.
 
+### Open source
+
+Most of my public code is payments tooling: SDKs and store plugins for the Edge gateway.
+
+| | |
+| --- | --- |
+| [xkpassword](https://github.com/jdeen/xkpassword) | Memorable, hard-to-crack password generator for Ruby. 150k+ downloads on RubyGems. |
+| [edge-ruby](https://github.com/ziyan-junaideen/edge-ruby) · [edge-php-sdk](https://github.com/ziyan-junaideen/edge-php-sdk) | API clients for the Edge JSON:API. |
+| [solidus_edge](https://github.com/ziyan-junaideen/solidus_edge) · [edge-woocommerce](https://github.com/ziyan-junaideen/edge-woocommerce) · [omnipay-edge](https://github.com/ziyan-junaideen/omnipay-edge) | Store plugins that take card payments through a hosted iframe, so card data never reaches the merchant's server. |
+| [ex_quickbooks](https://github.com/ziyan-junaideen/ex_quickbooks) · [ex_disposable](https://github.com/ziyan-junaideen/ex_disposable) | Elixir libraries for QuickBooks and disposable-email detection. |
+| [jdeen-cli](https://github.com/ziyan-junaideen/jdeen-cli) | Go command-line client for my site's JSON:API. |
+
 ### Products I've built
 
 I designed and built these products end to end, from the data model to deployment. Each is a Phoenix LiveView app on PostgreSQL, shipped through GitHub Actions to servers provisioned with Ansible. The code is in private repositories, which is why much of my contribution graph doesn't link to public code.
@@ -26,18 +38,6 @@ I've also built foundations for specific industries. Each one already covers the
 - **[Estate](https://estate.jdeen.com)**, for real-estate agencies: a listings website, a back office, and a portal where landlords, tenants, buyers and sellers manage shortlists, enquiries, viewings and invoices.
 - **Counsel**, for law firms, chambers and solo lawyers: a practice website and administration, designed to sync the practice's profile with The Roll.
 - **Vigil**, for funeral homes: a public website, a staff back office and a family portal.
-
-### Open source
-
-Most of my public code is payments tooling: SDKs and store plugins for the Edge gateway.
-
-| | |
-| --- | --- |
-| [xkpassword](https://github.com/jdeen/xkpassword) | Memorable, hard-to-crack password generator for Ruby. 150k+ downloads on RubyGems. |
-| [edge-ruby](https://github.com/ziyan-junaideen/edge-ruby) · [edge-php-sdk](https://github.com/ziyan-junaideen/edge-php-sdk) | API clients for the Edge JSON:API. |
-| [solidus_edge](https://github.com/ziyan-junaideen/solidus_edge) · [edge-woocommerce](https://github.com/ziyan-junaideen/edge-woocommerce) · [omnipay-edge](https://github.com/ziyan-junaideen/omnipay-edge) | Store plugins that take card payments through a hosted iframe, so card data never reaches the merchant's server. |
-| [ex_quickbooks](https://github.com/ziyan-junaideen/ex_quickbooks) · [ex_disposable](https://github.com/ziyan-junaideen/ex_disposable) | Elixir libraries for QuickBooks and disposable-email detection. |
-| [jdeen-cli](https://github.com/ziyan-junaideen/jdeen-cli) | Go command-line client for my site's JSON:API. |
 
 ### Stack
 
