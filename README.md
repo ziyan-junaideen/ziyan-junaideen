@@ -6,8 +6,8 @@ Lead software engineer working in **Ruby on Rails** and **Elixir/Phoenix**, with
 
 ### What I've done
 
-- **Edge Payments Technologies** (2022–2026), founding engineer, then lead of the tooling team of 3. Built the payment gateway in Rails, took it through RS2 processor certification, and migrated it to Elixir and Phoenix. Later built merchant onboarding (KYB/KYC with Middesk and Veriff, bank verification with Plaid), 3-D Secure, invoicing and hosted checkout.
-- **GivingFire** (2017–2022), sole engineer on a Rails donation platform used by about 250 churches and non-profits, processing $100M+ a year across card, ACH and cash.
+- **[Edge Payments Technologies](https://tryedge.io)** (2022–2026), founding engineer, then lead of the tooling team of 3. Built the payment gateway in Rails, took it through RS2 processor certification, and migrated it to Elixir and Phoenix. Later built merchant onboarding (KYB/KYC with Middesk and Veriff, bank verification with Plaid), 3-D Secure, invoicing and hosted checkout.
+- **[GivingFire](https://givingfire.com)** (2017–2022), sole engineer on a Rails donation platform used by about 250 churches and non-profits, processing $100M+ a year across card, ACH and cash.
 - Before that: e-commerce and logistics at Textbook Valet, and a fashion marketplace at Orpiva.
 
 ### Open source
